@@ -1,0 +1,8 @@
+# The Best Management Practices (BMP) Website is being resurrected. One of the issues is that in the previous iteration, local copies of BMP pdf's where used and linked to. We really would rather link to the primary source of the information and that's what this part of the resurrection process is about. How we do that. What is the workflow and execution?
+
+## Steps
+1. Identify which PDF's need to be replaced with a link to the external source. We'll need to know the HTML source file the internal PDF link is used, the text of the internal link (the target to be replaced), and the alternative link text (the source link replacement).
+2. Set up a Google sheet where a set of volunteers can go through and create a replacement link for each problem PDF. The sheet will have Source HTML file, target internal PDF link, source external PDF link (to be added by volunteers).
+3. We will also add an "owner" field to the sheet. Volunteers should assign themselves the owner of the links they are working on. Say, roughly, 10 at a time. That way we know who is working on what - and can avoid duplication and stepping on each others toes in this process.
+## Workflow
+![PDF Link Workflow](https://github.com/tsmcgrath/BMPStaging/blob/master/PDFLinkWorkflow.png)
