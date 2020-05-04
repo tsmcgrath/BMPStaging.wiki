@@ -7,3 +7,4 @@ The Best Management Practices (BMP) Website is being resurrected. One of the iss
 3. We will also add an "owner" field to the sheet. Volunteers should assign themselves the owner of the links they are working on. Say, roughly, 10 at a time. That way we know who is working on what - and can avoid duplication and stepping on each others toes in this process.
 ## Workflow
 ![PDF Link Workflow](https://github.com/tsmcgrath/BMPStaging/blob/master/PDFLinkWorkflow.png)
+4. Once you have assigned the row or rows to yourself to review. Open the .pdf file to review contents. You can do this[this Github page](https://github.com/tsmcgrath/BMPStaging/tree/master/BMPpdfs)from  using the following sequence: Copy the pdf file name from the sheet. Open the Github folder with the files. Use [Cntrl]-F to "find" the name of the pdf file and double click on it to open it.
